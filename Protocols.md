@@ -34,13 +34,32 @@ ID_3 : 11
 ##### COMMANDS
 There are total of 8 commands used in manual mode.
 ```
-COMMAND_NONE        0000'
-COMMAND_UP          0001'
-COMMAND_UPRIGHT     0010'
-COMMAND_RIGHT       0011'
-COMMAND_DOWNRIGHT   0100'
-COMMAND_DOWN        0101'
-COMMAND_DOWNLEFT    0110'
-COMMAND_LEFT        0111'
-COMMAND_UPLEFT      1000'
+COMMAND_NONE        0000
+COMMAND_UP          0001
+COMMAND_UPRIGHT     0010
+COMMAND_RIGHT       0011
+COMMAND_DOWNRIGHT   0100
+COMMAND_DOWN        0101
+COMMAND_DOWNLEFT    0110
+COMMAND_LEFT        0111
+COMMAND_UPLEFT      1000
+```
+
+### HeartBeat Protocol
+Command protocol is used in automate mode to serve 2 purposes.  
+One is to check if robot is still running. Second is to check for task status (OK/ERR).
+
+
+#### Format
+```
+| _ _  | _ _ | _ _ _ _ |
+| TYPE | NOT USED      |
+```
+
+##### TYPES
+```
+HEART_REQ 0000
+HEART_ACK 0000
+HEART_OK  0000
+HEART_ERR 0000
 ```
