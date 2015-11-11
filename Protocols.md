@@ -59,7 +59,7 @@ One is to check if robot is still running. Second is to check for task status (O
 ##### TYPES
 ```
 HEART_REQ 0000
-HEART_ACK 0000
-HEART_OK  0000
-HEART_ERR 0000
+HEART_ACK 0100
+HEART_OK  1000
+HEART_ERR 1100
 ```
